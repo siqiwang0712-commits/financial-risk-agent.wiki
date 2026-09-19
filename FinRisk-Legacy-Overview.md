@@ -1,5 +1,7 @@
 # FinRisk — Evidence-Grounded Financial Risk Intelligence
 
+_This page documents an earlier stage of FinRisk. For the current architecture and project overview, see **FinRisk Overview**._
+
 > **A student-led, AI-assisted project exploring a simple question: how can AI participate in financial-risk analysis without being blindly trusted?**
 
 FinRisk is a financial-risk analysis and management research prototype that combines deterministic financial computation, traditional financial models, expert rules, constrained LLM reasoning, evidence verification, and auditable decision logic.
